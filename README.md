@@ -1,6 +1,4 @@
-<p align="center">
-  <img alt="Doogle mark" src="public/doogle-mark.png" height="80">
-</p>
+
 <p align="center">
   <img alt="Doogle" src="public/doogle-wordmark.png" height="64">
 </p>
