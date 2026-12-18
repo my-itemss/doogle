@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Search works - Doogle</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/fa/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-white font-sans text-neutral-800">
+  <main id="content" class="mx-auto w-full max-w-3xl flex-1 px-6 py-10">
+    <h1 class="mb-6 text-4xl">How Search works</h1>
+    <div class="space-y-4 leading-7">
+      <h2 class="pt-4 text-xl font-medium">1. Crawling</h2>
+      <p>A crawler starts from a list of websites, reads each site’s <code>robots.txt</code> and sitemaps, downloads pages politely and follows their links. Pages that ask not to be indexed are skipped.</p>
+      <h2 class="pt-4 text-xl font-medium">2. Indexing</h2>
+      <p>For every page Doogle stores the title, description, text and images, and builds a full-text index. Identical pages are stored once, and a page’s canonical address is respected.</p>
+      <h2 class="pt-4 text-xl font-medium">3. Ranking</h2>
+      <p>Results are scored by how well the words match, with title matches counting most, and multiplied by PageRank, which is computed from the links between crawled pages. No more than two results per site come before everyone else’s.</p>
+      <h2 class="pt-4 text-xl font-medium">4. Answering</h2>
+      <p>Your search runs against the index in a fraction of a second. Doogle also offers spelling suggestions from words it has really indexed, related searches from past searches, a calculator and a unit converter.</p>
+      <h2 class="pt-4 text-xl font-medium">5. Staying fresh</h2>
+      <p>Pages are re-checked on a schedule you choose. Unchanged pages are confirmed with a cheap request instead of being downloaded again.</p>
+    </div>
+  </main>
+  <script type="module" src="/shell.js"></script>
+</body>
+</html>

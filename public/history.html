@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History - Doogle</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/fa/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-white font-sans text-neutral-800">
+  <main id="content" class="mx-auto w-full max-w-3xl flex-1 px-6 py-10">
+    <p class="text-sm text-neutral-500">Search services</p>
+    <h1 class="mb-6 text-4xl">History</h1>
+    <div id="status" class="mb-8 flex items-center justify-between gap-4 rounded-3xl bg-blue-50 p-6"></div>
+    <nav id="tabs" class="mb-4 flex gap-6 border-b border-neutral-200 text-sm"></nav>
+    <div class="mb-2 flex items-center gap-3">
+      <div class="flex flex-1 items-center gap-2 rounded-full bg-neutral-100 px-4 py-2">
+        <i class="fa-solid fa-magnifying-glass text-neutral-500"></i>
+        <input id="filter" type="search" placeholder="Search your history" class="min-w-0 flex-1 bg-transparent outline-none">
+      </div>
+      <div id="deleteWrap" class="relative"></div>
+    </div>
+    <div id="list"></div>
+  </main>
+  <script type="module" src="/shell.js"></script>
+  <script type="module" src="/history.js"></script>
+</body>
+</html>
